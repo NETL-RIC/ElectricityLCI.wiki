@@ -23,5 +23,11 @@ If no error code is returned, the libraries are installed. See any example file 
 The current version is designed to be run via an IDE (integrated development environment). Python for Windows comes with
  IDLE and can be used, or another IDE supporting Python can be used.
  
+## Building an electricity life cycle inventory models
+electricitylci will build components of life cycle inventory models. To build a model,
+ the user must use an existing model_config file, or create a new config file with allowable parameter values.
+ The variable _model_name_ must be set in the model_config.py to match the name of the model config file.
+ Then functions in _init_ can be used, as in the build_model.py example, to generate components of the model, and write them out to csv files or
+ as an JSON-LD zip archive based the openLCA schema.
 
 
