@@ -6,8 +6,8 @@ See [Description](Description) for the layout of the package and detailed descri
 
 See [Using the output in openLCA software](Using%20the%20output%20in%20openLCA%20software) to see how to use the output files in freely available software for life cycle assessment.
 
-See 'Local-Installation-for-Programmers' for more advanced build info.
+See [Local Installation for Programmers](Local-Installation-for-Programmers) for more advanced build info.
 
-See 'Contributing' for a list of contributors.
+See [Contributing](Contributing) for a list of contributors.
 
 Test
