@@ -10,4 +10,4 @@ See [Local Installation for Programmers](Local-Installation-for-Programmers) for
 
 See [Contributing](Contributing) for a list of contributors.
 
-See [Module Description](module_descriptions/module_home) for a description of the modules.
+See [Module Description](module_home) for a description of the modules.
