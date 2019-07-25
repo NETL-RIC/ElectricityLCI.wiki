@@ -19,3 +19,6 @@ egrid_flowbyfacility.py
 egrid_subregion_data_writer.py  
 eia860_facilities.py
 [eia_trans_dist_grid_loss.py](eia_trans_dist_grid_loss.py)  
+[elementaryflows.py](elementaryflows.py)  
+[emissions_other_sources.py](emissions_other_sources.py)  
+[generation.py](generation.py)  
