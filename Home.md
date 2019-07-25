@@ -9,3 +9,5 @@ See 'Using the output in openLCA software' to see how to use the output files in
 See 'Local-Installation-for-Programmers' for more advanced build info.
 
 See 'Contributing' for a list of contributors.
+
+Test
