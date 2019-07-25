@@ -1,0 +1,9 @@
+# alt_generation module
+This module is an alternate version of generation.py, which attempts to
+improve calculation speed for aggregating emissions to the specified subregion.
+This module provides two key functions:
+1. alt_generation.aggregate_data: Aggregating a given set of facility-level 
+emissions to the specified level of subregion (BA-balancing authority areas, 
+FERC-Federal Energy Regulatory Commission regions, EIA-Energy Information 
+Administration regions, all-EIA regions, NERC-National American Electric 
+Reliability regions)
