@@ -1,6 +1,6 @@
 # ElectricityLCI Wiki
 
-See 'Build&Run' for installation and use instructions.
+See [Build&Run](Build-&-Run) for installation and use instructions.
 
 See 'Description' for the layout of the package and detailed description of the purpose of each file.
 
