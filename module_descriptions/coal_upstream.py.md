@@ -16,3 +16,14 @@ This module provides one main function:
 + coal_upstream.generate_upstream_coal: This will download the EIA data if 
 it doesn't already exist, and use the fuel consumption data for the given 
 year to scale the NETL life cycle inventory for mining.
+
+Required data:
+EIA-7a - Historical coal production - Coal supply region
+
+EIA-923, page 5 - Fuel Receipts and Costs - Mass of coal, coal type, coalmine type
+
+Coal_model_Basin_and_transportation_inventory.xlsx - NETL mining and transportation
+emissions
+
+2016_Coal_Trans_By_Plant_ABB_Data.csv - average transportation distances between NERC regions
+and coal supply regions for 2016
