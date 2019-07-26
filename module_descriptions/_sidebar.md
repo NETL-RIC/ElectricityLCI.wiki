@@ -1,7 +1,7 @@
 [Home](Home)
 
-__[List of modules]__(module_home)  
-[__init__.py](__init__.py)  
+[__List of modules__](module_home)  
+[\__init__.py](__init__.py)  
 [aggregation_selector.py](aggregation_selector.py)  
 [alt_generation.py](alt_generation.py)  
 [ampd_plant_emissions.py](ampd_plant_emissions.py)  
