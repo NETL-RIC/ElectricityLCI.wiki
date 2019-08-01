@@ -10,3 +10,6 @@ The module contains a single function ampd_plant_emissions.generate_plant_emissi
 which will dowload the data as necessary, perform all calculations and comparisons,
 and return a dataframe that is ready to be concactenated with the rest of the
 facility-level emissions.
+
+Required Data
+Air Markets Program Data
