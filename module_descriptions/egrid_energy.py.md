@@ -4,10 +4,10 @@ __Description:__ This module performs calculations on eGrid data from `egrid_flo
 
 __Functions:__ Though uncalled, this module contains `list_egrid_facilities_with_positive_generation`, which returns a list of all facilities with an electricity product greater than zero, and `list_egrid_facilities_in_efficiency_range`, which returns a list of all facilities operating with an efficiency that lies between the two input parameters.
 
-Data: 
+__Data:__ 
 * `egrid_energy.py` calls `egrid_flowbyfacility`, a [function](https://github.com/jump2conclusionsmatt/ElectricityLCI/wiki/egrid_flowbyfacilty.py) from egrid_flowbyfacilty.py that returns a dataframe sorted by `FacilityID` and various flow types.
 
-Dependencies:
+__Dependencies:__
 1. numpy
 2. pandas
 3. os.path --> join
