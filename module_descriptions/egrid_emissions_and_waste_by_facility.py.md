@@ -10,6 +10,6 @@ __Data:__ None outside of StEWI
 
 __Dependencies:__
 * pandas
-* stweicombo
+* stewicombo
 * os
 * electricitylci
