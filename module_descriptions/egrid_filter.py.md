@@ -5,7 +5,8 @@ __Functions:__
 * `list_FRS_ids_filtered_for_NAICS()` - The purpose of this function is to filter the `eGRID` facilities in the dataframe described above to only include the facilities included in the power sector and those with biomass as the primary fuel type.
 
 __Data:__
-* eGRID 
+* eGRID
+* NAICS Info
 
 __Dependencies:__
 * pandas
