@@ -14,4 +14,3 @@ Reliability regions). In the process of aggregating data, a number of sub-routin
 are performed.  
 * `olcachema_genprocess(database, upstream_dict={}, subregion="BA")` - Turns the dataframe of aggregated
 emissions into an openLCA-schema compatible dictionary. 
-````

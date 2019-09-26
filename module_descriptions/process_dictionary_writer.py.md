@@ -1,0 +1,2 @@
+__Description:__
+ This script is used by generation(main), generation mix, surplus, consumption and distribution inventory generators of this module to actually write the dictionaries in a jsonld type format as prescribed by OpenLCA software.

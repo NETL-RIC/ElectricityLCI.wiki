@@ -1,3 +1,4 @@
+__Description:__
 This data will generate the annual emissions from coal mining and transportation
 using life cycle inventory developed at the National Energy Technology Laboratory
 combined with fuel receipt data from EIA. The provided life cycle inventory for coal mining
@@ -12,8 +13,8 @@ source of coal, as mapped by the module, so the only thing that could change
 the annual coal transportation inventory is if a particular plant began receiving
 coal of a different type, from a different type of mine, and from a different location.
 
-This module provides one main function:
-+ coal_upstream.generate_upstream_coal: This will download the EIA data if 
+__Functions:__
++ `coal_upstream.generate_upstream_coal`: This will download the EIA data if 
 it doesn't already exist, and use the fuel consumption data for the given 
 year to scale the NETL life cycle inventory for mining.
 

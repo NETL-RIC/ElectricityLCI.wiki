@@ -1,0 +1,2 @@
+__Description:__  
+Compiles the emission and generation data to create emission factor. Along with that uncertainty information for all relevant emission factors are calculated using a log normal distribution.

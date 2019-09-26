@@ -1,0 +1,1 @@
+__Description:__ Sets paths, variables and functions used by more than one module

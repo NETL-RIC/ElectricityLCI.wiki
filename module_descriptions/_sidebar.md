@@ -32,6 +32,7 @@
 [globals.py](globals.py)  
 [hydro_upstream.py](hydro_upstream.py)  
 [import_impacts.py](import_impacts.py)  
+[main.py](main.py)  
 [model_config.py](model_config.py)  
 [natural_gas_upstream.py](natural_gas_upstream.py)  
 [nuclear_upstream.py](nuclear_upstream.py)  

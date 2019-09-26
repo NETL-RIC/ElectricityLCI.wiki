@@ -1,8 +1,8 @@
 Contains 1 function to return the correct region to aggregate results. Various 
 functions throughout the project accept `subregion` or `region` parameter, so 
-this module was created to provide consistency and reduce the repitition. T with 
-the following choices:
-+ `all`: Energy Information Administration (EIA) subregion
+this module was created to provide consistency and reduce the repetition. The 
+the following choices are available:
++ `eGRID`: eGRID regions
 + `EIA`: EIA region
 + `FERC`: Federal Energy Regulatory Commission (FERC) regions  
 + `BA`: Balancing Authority Areas
