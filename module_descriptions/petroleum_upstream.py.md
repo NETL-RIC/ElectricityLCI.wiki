@@ -1,9 +1,9 @@
-__Description:__ This module operates immediately, calling the `generate_petroleum_upstream(year)` function within, generating the total annual upstream (extraction, transport, and refining) petroleum emissions for each petroleum power plant in EIA923.
+__Description:__ This module generates the total annual upstream (extraction, transport, and refining) petroleum emissions for each petroleum power plant in EIA923.
 * Using LCA information for impacts of DFO and RFO fuel types in the various PADD regions, this module populates a dataframe (`merged_inventory`) with data on impact flows of each individual petroleum plant in the EIA923 database.
 
 __Functions:__
 * `generate_petroleum_upstream(year)` - All content in this module is contained within this function.
-* Calls [`read_eia923_fuel_receipts(year)`](https://github.com/jump2conclusionsmatt/ElectricityLCI/wiki/coal_upstream.py)
+* Calls [`read_eia923_fuel_receipts(year)`](coal_upstream.py)
 
 __Data:__
 * `EIA-923` - The survey Form EIA-923 collects detailed electric power data -- monthly and annually -- on electricity generation, fuel consumption, fossil fuel stocks, and receipts at the power plant and prime mover level ([_EIA_](https://www.eia.gov/electricity/data/eia923/))

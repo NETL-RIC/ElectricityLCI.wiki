@@ -1,4 +1,4 @@
-__Description:__ This module uses LCA emissions data to calculate the upstream component of geothermal power generation (extraction, processing, and transportation) for every plant in EIA-923. The output dataframe, `geo_merged`, organizes the emissions by plant ID, scaled by the electricity generated at that plant. The dataframe is outputted as a CSV file: `geothermal_emissions_{year}.csv` 
+__Description:__ This module uses LCA emissions data to calculate the emissions of geothermal power generation for every plant in EIA-923. The output dataframe, `geo_merged`, organizes the emissions by plant ID, scaled by the electricity generated at that plant. The dataframe is outputted as a CSV file: `geothermal_emissions_{year}.csv` 
 
 
 __Functions:__

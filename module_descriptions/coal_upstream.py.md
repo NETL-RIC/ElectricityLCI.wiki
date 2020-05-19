@@ -23,8 +23,9 @@ EIA-7a - Historical coal production - Coal supply region
 
 EIA-923, page 5 - Fuel Receipts and Costs - Mass of coal, coal type, coalmine type
 
-Coal_model_Basin_and_transportation_inventory.xlsx - NETL mining and transportation
-emissions
+coal_mining_lci.csv - NETL mining emissions
+
+Coal_model_transportation_inventory.xlsx - NETL transportation emissions
 
 2016_Coal_Trans_By_Plant_ABB_Data.csv - average transportation distances between NERC regions
 and coal supply regions for 2016

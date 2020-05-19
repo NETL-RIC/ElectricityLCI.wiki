@@ -1,4 +1,5 @@
-__Description:__ This module operates immediately, calling the `generate_upstream_wind(year)` function within. This generates the annual emissions of each flowtype for wind farm construction for each plant in EIA923 based on upstream contributions. Emissions from the construction of turbines are accounted for elsewhere.
+__Description:__ This module generates the annual emissions of each flowtype for wind farm construction for each plant in EIA923 based on upstream contributions. 
+
 * Information in the main dataframe is transposed and then melted, such that the output structure is a row for each flow type for each facility.
 
 __Functions:__

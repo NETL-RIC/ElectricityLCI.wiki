@@ -1,5 +1,5 @@
 __Description:__  
-Uses aggregate U.S.-level inventory to fuel category. These U.S. fuel 
+Uses aggregate U.S.-level inventory for each fuel category. These U.S. fuel 
 category inventories are then used as proxies for Canadian generation. The
 inventories are weighted by the percent of that type of generation for the 
 Canadian balancing authority area (e.g., if the BC Hydro & Power Authority
