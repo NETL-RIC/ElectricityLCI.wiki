@@ -11,7 +11,7 @@ New model config files must follow the same naming scheme: *your_name*_config.ym
 
 
 ## Python files
-Found in the electricitylci folder or analysis folder. A description of the variou
+Found in the electricitylci folder or analysis folder. A description of the various
 python files can be found in [module descriptions](module_home)
 
 ## Output files
