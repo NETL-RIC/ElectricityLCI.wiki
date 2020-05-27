@@ -1,4 +1,6 @@
-Wesley Ingwersen*, US Environmental Protection Agency, National Risk Management Research Laboratory
+# Contributers
+
+Wesley Ingwersen*, US Environmental Protection Agency, Center for Environmental Solutions & Emergency Response (CESER)
 
 Tapajyoti Ghosh, Ohio State University, formerly ERG
 
@@ -22,9 +24,11 @@ Jadon Grove, National Energy Technology Laboratory
 
 Greg Schivley
 
+Daniel L. Young, US Environmental Protection Agency, Center for Environmental Solutions & Emergency Response (CESER)
+
 *Principal Investigator (PI) and Technical Lead
 
-Portions of the code are derived from the Public Utility Data Liberation Project (PUDL) 
+Portions of the code are derived from the Public Utility Data Liberation Project (PUDL)
 
 Copyright 2017-2019 Catalyst Cooperative and the Climate Policy Initiative
 

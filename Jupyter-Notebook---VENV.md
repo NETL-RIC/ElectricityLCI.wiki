@@ -9,8 +9,10 @@ Data cleaning and transformation, numerical simulation, statistical modeling, da
 ## Visual Studio Code
 
 Installation of Jupyter Notebook and creating a python virtual environment instructions in VS Code.
+
 1. [Install VS Code (if not installed)](https://code.visualstudio.com/download)
 2. [Clone ElectricityLCI in VS Code](https://github.com/USEPA/ElectricityLCI.git)
+
 * Click 'Source Control,'
 * Click 'Clone Repository,'
 * Enter 'https://github.com/USEPA/ElectricityLCI.git.'
