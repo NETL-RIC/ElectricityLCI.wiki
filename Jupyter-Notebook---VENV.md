@@ -24,7 +24,6 @@ Installation of Jupyter Notebook and creating a python virtual environment instr
 4. Install pip dependencies
 
 * [ **pip install jupyter** ]
-* [ **pip install git+https://github.com/USEPA/standardizedinventories@v0.9.1#egg=standardizedinventories** ]
 * [ **pip install -e electricitylci** ]
 
 5. On the left side of the bottom info bar, click on the current Python environment to change it.

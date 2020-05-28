@@ -1,6 +1,6 @@
 # ElectricityLCI Wiki
 
-See [Build & Run](Build-&-Run) for installation and use instructions.
+See [Install & Run](Install-&-Run) for installation and basic instructions for building an Electricity Life Cycle Inventory model with the module.
 
 See [Description](Description) for the layout of the package and detailed description of the purpose of each file.
 

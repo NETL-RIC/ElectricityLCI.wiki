@@ -1,6 +1,4 @@
-# Preferred Method Version Deployment
-
-This section describes a step-by-step installation of the latest version update from GitHub to the user's computer.
+This section describes a step-by-step installation of a release version for those intended to use ElectricityLCI. 
 ***
 
 ## Prerequisites
@@ -13,23 +11,27 @@ a. When installing, make sure that pip gets chosen as an additional feature.
 
 ## Installation of python module
 
-To download, you can select the most recent code in the Master branch or the release of interest and click the Source Code in your preferred format. Unzip/decompress
- this file to a local folder. You can then install it by opening up a command line, navigating to that local folder
-If you're using the master branch, if you have navigated  to the unzipped folder, this will look like
->pip install -e electricitylci-master
+Install a release directly from github using pip. From a command line interface, run:
 
-This will install the electricitylci python libraries that are part of this package and their dependencies.
+> pip install git+https://github.com/USEPA/ElectricityLCI.git@v1.0#egg=electricitylci
+
+where you can replace 'v1.0' with the version you wish to use under [Releases](https://github.com/USEPA/ElectricityLCI/releases).
 
 You can test the installation by opening up a Python console and entering
->> import electricity
+>> import electricitylci
 
 If no error code is returned, the libraries are installed. See any example file in the examples folder for an example of the use of the module.
-The current version is designed to be run via an IDE (integrated development environment). Python for Windows comes with
- IDLE and can be used, or another IDE supporting Python can be used.
+
+## Remove the installation
+
+The user can uninstall the python module from a command line interface with:
+
+> pip uninstall electricitylci
+
 
 ## Building electricity life cycle inventory models
 
 A user can run the main.py module (`python main.py`) to generate a zip file
 containing an openLCA-schema json-ld. Upon executing the user will be asked
-to specify a configuration file. The json-ld will contain the data as specified
-in that configurationf file.
+to select a choice of models to build in the console. Upon selection of the model, the build process will commence and the the user will be provided a series of informational messages with updated on the model building process. Once complete, the a zip archive (.zip) will be created  
+in that configuration file. This file can then be imported into [openLCA software](Using%20the%20output%20in%20openLCA%20software). 
