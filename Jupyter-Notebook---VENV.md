@@ -25,11 +25,10 @@ Installation of Jupyter Notebook and creating a python virtual environment instr
 
 * [ **pip install pandas** ]
 * [ **pip install numpy** ]
-* [ **pip install electricitylci** ]
 * [ **pip install jupyter** ]
 * [ **pip install git+https://github.com/USEPA/standardizedinventories@v0.9.1#egg=standardizedinventories** ]
-* [ **python -m setup.py build** ]
-* [ **python -m setup.py install** ]
+* [ **python setup.py build** ]
+* [ **python setup.py install** ]
 
 5. On the left side of the bottom info bar, click on the current Python environment to change it.
 6. In the resulting dropdown at the top of VS Code, select your pre-existing virtual environment. The bottom-left Python environment should now show your selected virtual environment.
