@@ -32,4 +32,6 @@ Installation of Jupyter Notebook and creating a python virtual environment instr
 
 5. On the left side of the bottom info bar, click on the current Python environment to change it.
 6. In the resulting dropdown at the top of VS Code, select your pre-existing virtual environment. The bottom-left Python environment should now show your selected virtual environment.
+7. On the top right side of the screen (Next to Jupyter Server) click on the Python Kernel to change it.
+8. Repeat step 6.
 
