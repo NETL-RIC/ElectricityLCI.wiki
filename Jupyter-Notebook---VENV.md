@@ -23,8 +23,7 @@ Installation of Jupyter Notebook and creating a python virtual environment instr
 
 4. Install pip dependencies
 
-* [ **pip install pandas** ]
-* [ **pip install numpy** ]
+* [ **pip install -r requirements.txt** ]
 * [ **pip install jupyter** ]
 * [ **pip install git+https://github.com/USEPA/standardizedinventories@v0.9.1#egg=standardizedinventories** ]
 * [ **python setup.py build** ]
