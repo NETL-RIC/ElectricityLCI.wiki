@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Build & Run](Build-&-Run)
+[Install & Run](Install-&-Run)
 
 [Description](Description)
 
