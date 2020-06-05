@@ -8,6 +8,8 @@ See [Using the output in openLCA software](Using%20the%20output%20in%20openLCA%2
 
 See [Development Tips](Development-Tips) for more advanced build info for developers.
 
+See [Jupyter Notebook VENV](Jupyter-Notebook---VENV) for how you can install it in a virtual environment with Visual Studio and launch a Jupyter Notebook.
+
 See [Contributing](Contributing) for how to contribute.
 
 See [Module Description](module_home) for a description of the modules.
