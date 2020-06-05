@@ -1,5 +1,3 @@
-# Development
-
 electricitylci was developed in a variety of operating systems, using a mix of development environments and editors:
 
 * PyCharm Python IDE, Community Edition
@@ -7,8 +5,6 @@ electricitylci was developed in a variety of operating systems, using a mix of d
 * Microsoft Visual Studio Code
 
 That being said, you should be able to use whatever python tools you want to use/modify this package.
-
-## Some additional tips
 
 If getting permissions to install the various required packages is troublesome,
 an alternative is to download the source for the packages from github and add those

@@ -6,8 +6,7 @@ This section describes a step-by-step installation of a release version for thos
 1. **Python 3.6.5 or greater** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
 a. When installing, make sure that pip gets chosen as an additional feature.
 2. The latest version of **Pip**. Included with Python installation.
-3. The Standardized Emissions and Waste Inventories (StEWI) python package. [See installation instructions](https://github.com/USEPA/standardizedinventories/wiki/Build-&-Run).
-4. The Federal LCA Commons Elementary Flow List python package. [See installation instructions](https://github.com/USEPA/standardizedinventories/wiki/Build-&-Run).
+
 
 ## Installation of python module
 

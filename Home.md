@@ -6,8 +6,12 @@ See [Description](Description) for the layout of the package and detailed descri
 
 See [Using the output in openLCA software](Using%20the%20output%20in%20openLCA%20software) to see how to use the output files in freely available software for life cycle assessment.
 
-See [Local Installation for Programmers](Local-Installation-for-Programmers) for more advanced build info.
+See [Development Tips](Development-Tips) for more advanced build info for developers.
 
-See [Contributing](Contributing) for a list of contributors.
+See [Contributing](Contributing) for how to contribute.
 
 See [Module Description](module_home) for a description of the modules.
+
+See [People](Poeple) for a list of creators and maintainers of the project.
+
+Portions of the code are derived from the [Public Utility Data Liberation Project (PUDL)](https://github.com/catalyst-cooperative/pudl). 
