@@ -30,7 +30,12 @@ The user can uninstall the python module from a command line interface with:
 
 ## Building electricity life cycle inventory models
 
-A user can run the main.py module (`python main.py`) to generate a zip file
-containing an openLCA-schema json-ld. Upon executing the user will be asked
+Once installed the user can run from the terminal (e.g. Windows command prompt):
+
+```
+>python -m electricitylci.main
+```
+
+to generate a zip file containing an openLCA-schema json-ld. Upon executing the user will be asked
 to select a choice of models to build in the console. Upon selection of the model, the build process will commence and the the user will be provided a series of informational messages with updated on the model building process. Once complete, the a zip archive (.zip) will be created  
 in that configuration file. This file can then be imported into [openLCA software](Using%20the%20output%20in%20openLCA%20software). 
