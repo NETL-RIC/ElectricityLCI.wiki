@@ -14,6 +14,6 @@ See [Contributing](Contributing) for how to contribute.
 
 See [Module Description](module_home) for a description of the modules.
 
-See [People](Poeple) for a list of creators and maintainers of the project.
+See [People](People) for a list of creators and maintainers of the project.
 
 Portions of the code are derived from the [Public Utility Data Liberation Project (PUDL)](https://github.com/catalyst-cooperative/pudl). 
